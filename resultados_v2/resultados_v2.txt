@@ -1,0 +1,40 @@
+==============================================================================
+LEITURA DOS DADOS
+==============================================================================
+Projetos na aba principal com aba Users: 120
+Excluidos por esforco ausente ou estimado <= 0: 0
+Projetos analisados: 120
+Contagem de aprovacoes (0/1/2/3): {0: 55, 1: 43, 2: 6, 3: 16}
+
+==============================================================================
+ESTATISTICA DESCRITIVA (estouro de esforco, %)
+==============================================================================
+               n  media      dp  mediana     Q1      Q3    min     max  pct_estouro>0  pct_exatamente_0  n_organizacoes  mediana_IC95_inf  mediana_IC95_sup
+nivel                                                                                                                                                      
+Nenhuma       55  97.46  165.97    50.00   5.00  116.67 -33.33  1100.0          74.55             18.18              25             33.33             66.67
+Uma           43  88.45   95.22    60.00  33.33  100.00 -66.67   380.0          83.72             11.63              22             50.00            100.00
+Duas ou três  22  77.87   53.11    66.67  50.00  100.00   0.00   200.0          90.91              9.09              12             50.00            100.00
+
+==============================================================================
+CONFIRMATORIO (fixado no protocolo_v2)
+==============================================================================
+Kruskal-Wallis: H = 1.037, gl = 2, p = 0.5955
+epsilon^2 = H/(n-1) = 0.009
+alfa = 0.05 -> nao rejeita H0
+
+==============================================================================
+SENSIBILIDADE
+==============================================================================
+ANOVA de um fator: F = 0.193, p = 0.8249, eta^2 = 0.003
+
+==============================================================================
+COMPARACOES PAR A PAR (Mann-Whitney bilateral, correcao de Holm)
+==============================================================================
+Kruskal-Wallis NAO rejeitou H0: os pares abaixo sao so descritivos, nao interpretar.
+delta de Cliff > 0 => o primeiro grupo do par tende a ter estouro MAIOR.
+          Nenhuma x Uma           U =   1088.5  p = 0.5008  p_Holm = 1.0000  delta de Cliff = -0.079 [IC95 -0.304; +0.151]
+          Nenhuma x Duas ou três  U =    521.0  p = 0.3440  p_Holm = 1.0000  delta de Cliff = -0.139 [IC95 -0.387; +0.116]
+              Uma x Duas ou três  U =    446.0  p = 0.7114  p_Holm = 1.0000  delta de Cliff = -0.057 [IC95 -0.335; +0.230]
+
+Lembretes: estudo observacional; projetos da mesma organizacao nao sao independentes;
+Kruskal-Wallis testa se algum grupo tende a valores maiores, nao igualdade de medianas.
